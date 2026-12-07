@@ -6,3 +6,9 @@
 
 # Macbook file
 .DS_Store
+
+# Terraform state & variable files (may contain sensitive data)
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example

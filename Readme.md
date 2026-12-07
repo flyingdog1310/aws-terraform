@@ -23,14 +23,20 @@ This project uses Terraform to automate the deployment and management of AWS inf
    terraform init
    ```
 
-3. Review the deployment plan:
+3. Create your variable file from the example and adjust the values:
    ```bash
-   terraform plan
+   cp env/env.tfvars.example env/env.tfvars
+   ```
+   `env/env.tfvars` is git-ignored and must not be committed.
+
+4. Review the deployment plan:
+   ```bash
+   terraform plan -var-file=env/env.tfvars
    ```
 
-4. Apply the configuration:
+5. Apply the configuration:
    ```bash
-   terraform apply
+   terraform apply -var-file=env/env.tfvars
    ```
 
 ## Configuration Details
